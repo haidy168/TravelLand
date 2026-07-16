@@ -61,7 +61,7 @@ a{
     color: #EEC41E;
 }
 
-.one{
+header{
     width: 100%;
     min-height: 130vh;
     background-image: url("../images/hero-area.jpg");
@@ -98,7 +98,7 @@ header .title p{
     line-height: 1.6;
 }
 
-header .title button{
+.button{
     margin-top: 2.8125rem;
     padding: .75rem 1.875rem;
     background: #EEC41E;
