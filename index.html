@@ -3,11 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./css/all.css">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/style.css">
     <title>TravelLand</title>
 </head>
 <body>
-    <div class="Navbar">
+    <nav class="Navbar">
         <div class="container">
             <div class="logo">
                 <img src="./images/logo-2.svg" alt="logo">
@@ -38,18 +40,37 @@
                 </ul>
             </div>
         </div>
-    </div>
-    <div class="one">
+    </nav>
+    <header class="one">
         <div class="container">
-            <div>
+            <div class="title">
                 <h1>
-            Explore The World with <span>TraveLand</span>
+                  Explore The World with <span>TraveLand</span>
                  </h1>
-                 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.<br>
+                 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.
                      Molestiae quasi, fugiat sunt deserunt error provident.</p>
+                <button>Book now</button>
             </div>
          
         </div>
-    </div>
+    </header>
+
+
+
+
+
+
+
+    <script>
+window.addEventListener("scroll", function () {
+    const navbar = document.querySelector(".Navbar");
+
+    if (window.scrollY > 50) {
+        navbar.classList.add("active");
+    } else {
+        navbar.classList.remove("active");
+    }
+});
+</script>
 </body>
 </html>
