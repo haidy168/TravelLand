@@ -99,7 +99,7 @@ header .title p{
 }
 
 .button{
-    margin-top: 2.8125rem;
+    margin-top: 1.875rem;
     padding: .75rem 1.875rem;
     background: #EEC41E;
     color: #fff;
@@ -107,4 +107,81 @@ header .title p{
     border-radius: .625rem;
     cursor: pointer;
     font-size: 1rem;
+}
+.one{
+    padding-block: 8.125rem;
+    display: flex;
+    justify-content: space-between;
+}
+.one .image{
+   width: 47%;
+   margin-right: 1.25rem;
+   position: relative;
+}
+.one .image img{
+    width: 100%;
+    height: 31.25rem;
+    object-fit: cover;
+    border-radius:0 6.25rem 0 0;
+    
+
+}
+.one .image::after{
+    content: "experience 10 years ";
+    width: fit-content;
+    height: auto;
+    background-color:red;
+    color: #fff;
+    position: absolute;
+    left: 1.25rem;
+    top: .625rem;
+    padding: .3125rem;
+    border-radius: .625rem;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+
+}
+.one .about{
+    width: 50%;
+    color: #38424D;
+    font-family: "Poppins", sans-serif;
+    
+}
+.one .about .content{
+    width: 70%;
+}
+.one .about h2{
+    font-size: 2.375rem;
+    font-weight: 600;
+}
+.one .about h2 span{
+    color: #EEC41E;
+}
+.one .about p{
+    color: #747E88;
+    font-size: 1rem;
+    margin-top: 1.25rem;
+    position: static;
+
+}
+
+.one .cards .content{
+display: flex;
+
+flex-wrap: wrap;
+}
+.one .cards .card {
+text-align: center;
+ width: 30%;
+margin-top: 1.875rem ;
+margin-right: 1.875rem;
+padding-block: .5rem;
+box-shadow: 0 5px 10px rgba(0,0,0,0.05);
+}
+.one .cards .card h3{
+    font-weight: 900;
+
+}
+.one .cards .card p{
+    margin: .625rem;
 }
